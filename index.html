@@ -6,12 +6,14 @@
 *{box-sizing:border-box}body{margin:0;background:#101a1a;color:#eee8d9;font:16px/1.9 system-ui,sans-serif}nav,main,footer{width:min(1100px,90%);margin:auto}nav,footer{display:flex;justify-content:space-between;align-items:center;padding:22px 0;font-size:14px}nav{border-bottom:1px solid #465046}a{color:#ebcd91;text-underline-offset:5px}header{display:grid;grid-template-columns:44% 56%;align-items:center;padding:64px 0}header div{padding-right:7%}h1,h2{font-family:Georgia,"Yu Mincho",serif;line-height:1.25;font-weight:500}h1{font-size:clamp(48px,6vw,76px);margin:15px 0 24px}h1 span{display:block;font-size:42%;letter-spacing:.13em}h2{font-size:30px;margin-top:0}small,nav b{color:#e6c282;letter-spacing:.12em}p,li,footer{color:#ccd2c9}img{display:block;width:100%;border:1px solid #877248}header img{box-shadow:0 18px 44px #05090899}.btn,button{background:#ebca8c;color:#162320;border:none;padding:12px 24px;font:bold 16px/1.6 system-ui;display:inline-block;text-decoration:none;cursor:pointer;border-radius:3px;margin:12px 0}button:hover,.btn:hover{background:#ffe6ae}section{padding:40px 0;border-top:1px solid #45544c}.grid{display:grid;grid-template-columns:1fr 1fr;gap:26px}figure{margin:0}figcaption{margin-top:8px;font-size:14px}article{background:#1d302e;padding:clamp(18px,4vw,48px);border-left:3px solid #c49e59}code{color:#ffe0a7;overflow-wrap:anywhere}input{display:block;max-width:100%;padding:10px 0}output{display:block;color:#ffdfac}ol{padding-left:1.5em}footer{border-top:1px solid #45544c} @media(max-width:760px){header,.grid{grid-template-columns:1fr;gap:24px}header{padding:32px 0}header div{padding:0}footer{display:block}nav b{font-size:11px}}
 </style>
 <nav><b>ANTALOOR　/　日本語版ガイド</b><a href="https://github.com/zarame0141/TwoWorlds-JP">GitHub ↗</a></nav>
-<main><header><div><small>GOG　·　WINDOWS　·　VER. 1.7</small><h1>Two Worlds<span>日本語化パッチ</span></h1>
+<main><header><div><small>GOG　·　WINDOWS　·　VER. 1.7　/　パッチ 0.2</small><h1>Two Worlds<span>日本語化パッチ</span></h1>
 <p>妹キラを救うため、傭兵はアンタルアの地を旅する。村人からの依頼を引き受け、対立する勢力の間で自分の道を選ぶオープンワールドRPGです。</p>
-<p>会話やクエスト記録、装備、メニューを日本語で楽しむための非公式新訳版です。</p>
+<p>会話やクエスト記録、装備、メニューを日本語で楽しむための非公式の改訂版です。</p>
 <a class="btn" href="#make">日本語化ZIPを作る　↓</a></div>
 <a href="clean.png"><img src="clean.png" width="1024" style="height:auto" alt="日本語表示されたメインメニューと山間の風景"></a></header>
 <section><h2>実際のゲーム画面</h2><div class="grid">
+<figure><a href="quest.png"><img src="quest.png" alt="クエスト日誌に表示された「闇の中へ」の日本語本文"></a><figcaption>クエスト日誌「闇の中へ」</figcaption></figure>
+<figure><a href="skill.png"><img src="skill.png" alt="スキル画面で騎乗時のダメージボーナスを確認"></a><figcaption>スキル説明と効果量</figcaption></figure>
 <figure><a href="graphics.png"><img src="graphics.png" alt="解像度や被写界深度を選べるグラフィック設定"></a><figcaption>グラフィック設定</figcaption></figure>
 <figure><a href="ui.png"><img src="ui.png" alt="会話文の表示や自動保存の間隔を選べる設定画面"></a><figcaption>画面表示と操作の設定</figcaption></figure></div>
 <p>GOG 英語版 1.7、1024×768 で撮影。画像を選ぶと原寸で開きます。</p></section>
@@ -25,7 +27,8 @@
 <li>生成したZIPを展開し、<code>Language</code> と <code>Fonts</code> の2フォルダーを <code>TwoWorlds.exe</code> と同じ場所にコピーします。既存のフォルダーは統合します。</li>
 <li>起動して「初めから」「ロード」が表示されれば完了です。解除する場合はZIP内の10ファイルだけを取り除き、退避したファイルを戻します。</li></ol>
 <h3>文字の右端が欠ける場合</h3><p>ゲームを終了し、エクスプローラーで <code>shell:SavedGames</code> を開きます。<code>Two Worlds Saves</code> 内の <code>FontsCache</code> だけを未使用の名前に変更して再起動してください。キャッシュが作り直されます。セーブファイルや親フォルダーは削除しないでください。</p></section>
-<section><h2>新訳版について</h2><p>原文からローカル機械翻訳と手作業で訳した試作版です。誤訳や未訳、表示枠に収まらない箇所が残る可能性があります。映像に焼き込まれた英文や音声は変更されません。ほかのバージョンでは動作未確認です。生成したZIPは個人用です。再配布はお控えください。</p>
+<section id="tips"><h2>旅のヒント</h2><p>ロード画面では日本語が文字化けするため、ゲーム内は英語のままです。日本語訳をこちらで読めます。</p><details><summary style="color:#ebca8c;cursor:pointer">ヒント35件を開く</summary><ol><li>忍び足を使えば音を立てずに移動できる。</li><li>動物を狩ると錬金術に役立つ素材が手に入る。</li><li>イノシシやクマ、リーパーには斬撃武器が有効だ。</li><li>スケルトンや昆虫には打撃武器で挑もう。</li><li>動物を狩ると錬金術に役立つ素材が手に入る。</li><li>魔法石を使うと武器に魔法ダメージを与える力を付加できることがある。</li><li>魔法強化カードで呪文の威力を高めよう。</li><li>鉱物は錬金術の素材として非常に価値が高い。</li><li>錬金術で爆弾を作ったり武器に魔力を付与したりするには鉱物が必要だ。</li><li>毎晩、穢れの芽の周りに穢れに侵された生物が召喚される。</li><li>夜の森を支配するのは不死の獣たちだ。</li><li>転移門を使うにはまず起動しておく必要がある。</li><li>徒歩の敵には馬上からの攻撃が非常に効果的だ。</li><li>突進する馬からの一撃は強烈だ。敵を即死させることもある。</li><li>馬に乗って敵を踏みつけることができる。</li><li>新しいスキルは訓練師から学べる。街や村で探してみよう。</li><li>近くにいる馬は口笛を吹けば呼び寄せられる。</li><li>盗みを働くときは相手の背後に回り込もう。</li><li>忍び足で移動中は敵の頭上にこちらが見えているかを示す印が出る。</li><li>暗殺を使えるのは忍び足のときだけだ。</li><li>暗殺にはナイフか短剣が必要だ。</li><li>卑劣な一撃は盾を持った相手には使えない。</li><li>気絶攻撃は兜をかぶった相手には使えない。</li><li>錬金術を身につければ薬の品質を高められる。</li><li>錬金術の素材はほぼどこでも手に入る。</li><li>効果が永続する素材を使えば効果が永続する薬を作れる。</li><li>効果が永続する素材と一時的な効果の素材は混ぜないようにしよう。</li><li>回復効果のある素材で薬の毒性を抑えられる。</li><li>体力が自然に回復するのは武器を構えていないときだけだ。</li><li>魔法の杖を装備するとマナが増える。</li><li>複数の矢を放つ技は近距離で特に威力を発揮する。</li><li>盾があれば敵の矢を防げる。</li><li>矢で与えるダメージは筋力に左右されない。</li><li>水泳スキルを上げると泳ぐ速度が上がる。</li><li>ロックピックを買うなら盗品商を探そう。</li></ol></details></section>
+<section><h2>改訂版 0.2 について</h2><p>英語原文から Qwen3.5 9B で再翻訳し、原文との自動照合と手作業の校正を行いました。依頼品の受け渡し、目的地、スキルの発動条件を重点的に見直しました。</p><p>誤訳や未訳、表示枠に収まらない箇所が残る可能性があります。映像に焼き込まれた英文や音声は変更されません。ほかのバージョンでは動作未確認です。生成したZIPは個人用です。再配布はお控えください。</p>
 <a href="https://github.com/zarame0141/TwoWorlds-JP/issues">翻訳・表示の問題を報告する ↗</a></section></main>
 <footer>非公式ファンプロジェクト。ゲームと画面写真の権利は各権利者に帰属します。<a href="OFL.txt">フォントライセンス</a></footer>
 <script type="module">
